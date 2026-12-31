@@ -7,7 +7,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-atharvanavlekar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharvanavlekar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-thenavlekar.netlify.app-6D28D9?style=for-the-badge&logo=netlify&logoColor=white)](https://thenavlekar.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-atharvanavlekar.netlify.app-6D28D9?style=for-the-badge&logo=netlify&logoColor=white)](https://atharvanavlekar.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-thenavlekar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thenavlekar@gmail.com)
 [![Location](https://img.shields.io/badge/Mumbai-Maharashtra,_India-F59E0B?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -110,7 +110,7 @@ My background spans product development, UI/UX design, and business strategy, gi
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Portfolio — thenavlekar.netlify.app</h3>
+      <h3>🌐 Portfolio — atharvanavlekar.netlify.app</h3>
       <p>My personal developer portfolio showcasing projects, technical skills, and professional background. Designed and built from scratch with a focus on clean aesthetics and fast load times.</p>
       <p>
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -148,7 +148,7 @@ I'm always open to interesting projects, collaborations, or just a good tech con
 | Platform | Link |
 |---|---|
 | 💼 LinkedIn | [linkedin.com/in/atharvanavlekar](https://www.linkedin.com/in/atharvanavlekar) |
-| 🌐 Portfolio | [thenavlekar.netlify.app](https://thenavlekar.netlify.app/) |
+| 🌐 Portfolio | [atharvanavlekar.netlify.app](https://atharvanavlekar.netlify.app/) |
 | 📧 Email | [thenavlekar@gmail.com](mailto:thenavlekar@gmail.com) |
 | 📍 Location | Mumbai, Maharashtra, India |
 
